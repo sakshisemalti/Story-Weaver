@@ -293,4 +293,4 @@ app.get('*', (_, res) => res.sendFile(join(__dirname, '../frontend/dist/index.ht
 
 ---
 
-*Built for Microsoft Agents League Contest with ❤️ and GitHub Copilot*
+*Built for Microsoft Agents League Contest with GitHub Copilot and ❤️*
