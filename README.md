@@ -1,11 +1,11 @@
 # 📖 The Story Weaver
-### AI-Powered Interactive Story Generator — Hackathon Submission
+### AI-Powered Interactive Story Generator — Microsoft Agents League 2026 Contest
 
 > *"Every reader becomes the author. Every choice rewrites the world."*
 
 ---
 
-## 🧠 What Is This Project?
+## 🧠 About Project
 
 **The Story Weaver** is a full-stack web application that lets anyone create and experience a personalized, AI-generated interactive story — in real time, right in the browser.
 
@@ -293,4 +293,4 @@ app.get('*', (_, res) => res.sendFile(join(__dirname, '../frontend/dist/index.ht
 
 ---
 
-*Built for Agents League Contest with ❤️ and GitHub Copilot*
+*Built for Microsoft Agents League Contest with ❤️ and GitHub Copilot*
