@@ -134,42 +134,49 @@ story-app/
 ---
 
 ## 🚀 Quick Start
+ 
+### 1.Clone the Repository
+```
+git clone https://github.com/your-username/your-repo.git
+cd your-repo
+```
+### 2.Install Dependencies
+```
+# Install backend dependencies
+cd backend
+npm install
 
-### Prerequisites
-- Node.js 18+
-- [Ollama](https://ollama.com) installed and running
-
-### 1. Pull a model
+# Install frontend dependencies
+cd ../frontend
+npm install
+```
+### 3.Install & Start Ollama
+Download and install Ollama: 👉 https://ollama.com
+- Pull a model
 ```bash
 ollama pull gemma:2b
-# faster alternative:
-ollama pull llama3.2:1b
-```
-
-### 2. Start Ollama
-```bash
 ollama serve
 # Runs on http://localhost:11434
 ```
-
-### 3. Start the backend
+### 4. Start the backend
 ```bash
 cd backend
 npm install
-cp .env.example .env
+# create a file .env in backend folder
 npm start
 # Runs on http://localhost:3001
 ```
-
-### 4. Start the frontend
+### 5. Start Frontend
 ```bash
 cd frontend
 npm install
 npm run dev
 # Runs on http://localhost:3000
 ```
-
-Open `http://localhost:3000` and start weaving.
+🎉 You're Ready!
+Open in your browser:
+http://localhost:3000
+Start weaving your AI-generated story.
 
 ---
 
